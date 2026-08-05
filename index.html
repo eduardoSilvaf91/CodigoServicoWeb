@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <title>Pagina Inicial</title>
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Consulta de Código de Serviço</h2>
+
+        <p>Cole abaixo os CNAEs do Cartão CNPJ.</p>
+
+        <textarea id="entrada"></textarea>
+
+        <br>
+
+        <button onclick="consultar()">Consultar</button>
+
+        <div id="resultado"></div>
+
+    </div>
+
+    <footer>
+        <p>&copy; Versão 0.1 -Todos os direitos reservados.</p>
+    </footer>
+
+<!-- arquivo contendo o objeto cnaeIndex -->
+<script src="cnaeIndex.js"></script>
+
+<script>
+    function teste(){
+        console.log("Teste de função");
+    }
+
+
+function limparCNAE(cnae){
+    return cnae.replace(/\D/g,'');
+}
+
+function consultar(){
+
+    const texto=document.getElementById("entrada").value;
+    console.log("Texto de entrada:", texto);
+    const linhas=texto
+        .split("\n")
+        .map(l=>l.trim())
+        .filter(l=>l.length);
+    console.log("Linhas extraídas:", linhas);
+
+    let html=`
+    <table>
+        <tr>
+            <th>CNAE</th>
+            <th>Código Serviço</th>
+            <th>Descrição</th>
+            <th>Status</th>
+        </tr>
+    `;
+
+    linhas.forEach(linha=>{
+
+        const match=linha.match(/\d{2}\.\d{2}-\d-\d{2}/);
+        console.log(match);
+        if(!match)
+            return;
+
+        const cnaeOriginal=match[0];
+        const chave=limparCNAE(cnaeOriginal);
+
+        const registro=cnaeIndex[chave];
+
+        if(registro){
+
+            html+=`
+            <tr class="encontrado">
+                <td>${cnaeOriginal}</td>
+                <td>${registro.Item}</td>
+                <td>${registro.Descricao}</td>
+                <td>✔ Encontrado</td>
+            </tr>`;
+        }
+        else{
+
+            html+=`
+            <tr class="nao-encontrado">
+                <td>${cnaeOriginal}</td>
+                <td>-</td>
+                <td>-</td>
+                <td>Não encontrado</td>
+            </tr>`;
+        }
+
+    });
+
+    html+="</table>";
+
+    document.getElementById("resultado").innerHTML=html;
+
+}
+
+</script>
+
+</body>
+</html>
