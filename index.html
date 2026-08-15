@@ -4,106 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="icon.png" type="image/x-icon">
-    <link rel="stylesheet" href="styles.css">
-    <title>Pagina Inicial</title>
+    <link rel="stylesheet" href="Styles/styles.css">
+    <title>Consulta de Código de Serviço</title>
 </head>
 <body>
+    <header>
+        <div class="logo-container">
+            <img src="Icon/Logo.svg" alt="Logo" class="logo">
+            <h1>Service Code</h1>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Codigo</a>
+            <a href="#" id="cnae-link">Cnae</a>
+            <a href="#" id="lista-link">Lista</a>
+        </nav>
+    </header>
 
-    <div class="container">
+    <section class="main-content">  
 
-        <h2>Consulta de Código de Serviço</h2>
+        <div class="container">
 
-        <p>Cole abaixo os CNAEs do Cartão CNPJ.</p>
+            <h1>Consulta de Código de Serviço</h1>
 
-        <textarea id="entrada"></textarea>
+            <br>
 
-        <br>
+            <p>Cole abaixo os CNAEs do Cartão CNPJ.</p>
 
-        <button onclick="consultar()">Consultar</button>
+            <textarea placeholder="Digite aqui!" id="entrada" autofocus></textarea>
 
-        <div id="resultado"></div>
+            <br>
 
-    </div>
+            <button onclick="consultar()">
+                <img src="Icon/Search.svg" alt="Consultar" class="search">
+                <p>Consultar</p>
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="resultado" class="resultado-section"></section>
 
     <footer>
-        <p>&copy; Versão 0.1 -Todos os direitos reservados.</p>
+        <p>&copy; Versão 0.2 -Todos os direitos reservados.</p>
     </footer>
 
-<!-- arquivo contendo o objeto cnaeIndex -->
-<script src="cnaeIndex.js"></script>
+    <!-- arquivo contendo o objeto cnaeIndex -->
+    <script src="Js/cnaeIndex.js"></script>
+    <script src="Js/servicos.js"></script>
+    <script src="Js/scriptBuscaCodigoServico.js"></script>
+    <script>
+        const cnaeLink = document.getElementById("cnae-link");
+        const listaLink = document.getElementById("lista-link");
+        
+        cnaeLink.addEventListener("click", alertInfo);
+        listaLink.addEventListener("click", alertInfo);
 
-<script>
-    function teste(){
-        console.log("Teste de função");
-    }
-
-
-function limparCNAE(cnae){
-    return cnae.replace(/\D/g,'');
-}
-
-function consultar(){
-
-    const texto=document.getElementById("entrada").value;
-    console.log("Texto de entrada:", texto);
-    const linhas=texto
-        .split("\n")
-        .map(l=>l.trim())
-        .filter(l=>l.length);
-    console.log("Linhas extraídas:", linhas);
-
-    let html=`
-    <table>
-        <tr>
-            <th>CNAE</th>
-            <th>Código Serviço</th>
-            <th>Descrição</th>
-            <th>Status</th>
-        </tr>
-    `;
-
-    linhas.forEach(linha=>{
-
-        const match=linha.match(/\d{2}\.\d{2}-\d-\d{2}/);
-        console.log(match);
-        if(!match)
-            return;
-
-        const cnaeOriginal=match[0];
-        const chave=limparCNAE(cnaeOriginal);
-
-        const registro=cnaeIndex[chave];
-
-        if(registro){
-
-            html+=`
-            <tr class="encontrado">
-                <td>${cnaeOriginal}</td>
-                <td>${registro.Item}</td>
-                <td>${registro.Descricao}</td>
-                <td>✔ Encontrado</td>
-            </tr>`;
+        function alertInfo(){
+            alert("Ainda em desenvolvimento, versão 0.2");
         }
-        else{
-
-            html+=`
-            <tr class="nao-encontrado">
-                <td>${cnaeOriginal}</td>
-                <td>-</td>
-                <td>-</td>
-                <td>Não encontrado</td>
-            </tr>`;
-        }
-
-    });
-
-    html+="</table>";
-
-    document.getElementById("resultado").innerHTML=html;
-
-}
-
-</script>
-
+    </script>
 </body>
 </html>

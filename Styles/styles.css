@@ -1,0 +1,62 @@
+@import url(stylesHeader.css);
+@import url(stylesMain.css);
+@import url(stylesFooter.css);
+
+:root {
+    --amarelo: #F9C106;
+    --ciano: #009A8E;
+    --azul: #035CA2;
+    --verde-escuro: #004727;
+    --marrom: #4E2A2B;
+    --branco:#FEFEFE;
+    --branco2:#E9E9E9;
+    --preto: #222;
+    --cinza: #AAAAAA;
+
+    --text-color: #222;
+    --background-color: #f5f7fb;
+    --color-check: #00A000;
+    --color-error: #EE3333;
+    --shadow-color: #00000033;
+    
+    --button-width: 130px;
+    --button-padding: 0.3rem 0;
+    --button-search-padding: 0.5rem 0;
+    --border-radius: 8px;
+    --max-width: 1200px;
+
+    --icon-check: @import url(./Icon/Check.svg);
+    --icon-close: @import url(./Icon/Close.svg);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    /* padding: 1.5rem; */
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+img, video {
+    max-width: 100%;
+    display: block;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+
