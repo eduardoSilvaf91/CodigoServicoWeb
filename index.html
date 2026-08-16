@@ -15,7 +15,7 @@
         </div>
         <nav class="nav-links">
             <a href="index.html">Codigo</a>
-            <a href="#" id="cnae-link">Cnae</a>
+            <a href="pesquisaCnaePorCodigoServico.html" id="cnae-link">Cnae</a>
             <a href="#" id="lista-link">Lista</a>
         </nav>
     </header>
@@ -28,14 +28,14 @@
 
             <br>
 
-            <p>Cole abaixo os CNAEs do Cartão CNPJ.</p>
+            <p>Digite ou Cole abaixo os CNAEs do Cartão CNPJ.</p>
 
-            <textarea placeholder="Digite aqui!" id="entrada" autofocus></textarea>
+            <textarea placeholder="Formatos aceitos:  45.11-1-01  |  4511-1/01  |  4511-101" id="entrada" autofocus></textarea>
 
             <br>
 
             <button onclick="consultar()">
-                <img src="Icon/Search.svg" alt="Consultar" class="search">
+                <img src="Icon/Search.svg" alt="Consultar" class="search-img">
                 <p>Consultar</p>
             </button>
 
@@ -46,7 +46,7 @@
     <section id="resultado" class="resultado-section"></section>
 
     <footer>
-        <p>&copy; Versão 0.2 -Todos os direitos reservados.</p>
+        <p>&copy; Versão 0.3 -Todos os direitos reservados.</p>
     </footer>
 
     <!-- arquivo contendo o objeto cnaeIndex -->
@@ -54,10 +54,7 @@
     <script src="Js/servicos.js"></script>
     <script src="Js/scriptBuscaCodigoServico.js"></script>
     <script>
-        const cnaeLink = document.getElementById("cnae-link");
         const listaLink = document.getElementById("lista-link");
-        
-        cnaeLink.addEventListener("click", alertInfo);
         listaLink.addEventListener("click", alertInfo);
 
         function alertInfo(){

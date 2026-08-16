@@ -1,97 +1,97 @@
 const cnaeIndex = {
   "0161001": {
     "CNAE": "0161001",
-    "Item": "7.13",
+    "Item": "07.13",
     "Descricao": "serviço de pulverização e controle de pragas agrícolas"
   },
   "0161002": {
     "CNAE": "0161002",
-    "Item": "7.11",
+    "Item": "07.11",
     "Descricao": "serviço de poda de árvores para lavouras"
   },
   "0161003": {
     "CNAE": "0161003",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "serviço de preparação de terreno, cultivo e colheita"
   },
   "0161099": {
     "CNAE": "0161099",
-    "Item": "7.20",
+    "Item": "07.20",
     "Descricao": "atividades de apoio à agricultura não especificadas anteriormente"
   },
   "0162801": {
     "CNAE": "0162801",
-    "Item": "5.04",
+    "Item": "05.04",
     "Descricao": "serviço de inseminação artificial em animais"
   },
   "0162802": {
     "CNAE": "0162802",
-    "Item": "5.08",
+    "Item": "05.08",
     "Descricao": "serviço de tosquiamento de ovinos"
   },
   "0162803": {
     "CNAE": "0162803",
-    "Item": "5.08",
+    "Item": "05.08",
     "Descricao": "serviço de manejo de animais"
   },
   "0162899": {
     "CNAE": "0162899",
-    "Item": "5.08",
+    "Item": "05.08",
     "Descricao": "atividades de apoio à pecuária não especificadas anteriormente"
   },
   "0163600": {
     "CNAE": "0163600",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "atividades de pós-colheita"
   },
   "0210107": {
     "CNAE": "0210107",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "extração de madeira em florestas plantadas"
   },
   "0210109": {
     "CNAE": "0210109",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "produção de casca de acácia-negra - florestas plantadas"
   },
   "0220901": {
     "CNAE": "0220901",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "extração de madeira em florestas nativas"
   },
   "0220902": {
     "CNAE": "0220902",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "produção de carvão vegetal - florestas nativas"
   },
   "0220903": {
     "CNAE": "0220903",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "coleta de castanha-do-pará em florestas nativas"
   },
   "0220904": {
     "CNAE": "0220904",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "coleta de látex em florestas nativas"
   },
   "0220905": {
     "CNAE": "0220905",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "coleta de palmito em florestas nativas"
   },
   "0220906": {
     "CNAE": "0220906",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "conservação de florestas nativas"
   },
   "0220999": {
     "CNAE": "0220999",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "coleta de produtos não-madeireiros não especificados anteriormente em florestas nativas"
   },
   "0230600": {
     "CNAE": "0230600",
-    "Item": "7.14",
+    "Item": "07.14",
     "Descricao": "atividades de apoio à produção florestal"
   },
   "0500302": {
@@ -281,7 +281,7 @@ const cnaeIndex = {
   },
   "1830003": {
     "CNAE": "1830003",
-    "Item": "1.07",
+    "Item": "01.07",
     "Descricao": "reprodução de software em qualquer suporte"
   },
   "2212900": {
@@ -291,12 +291,12 @@ const cnaeIndex = {
   },
   "2330301": {
     "CNAE": "2330301",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "fabricação de estruturas pré-moldadas de concreto armado, em série e sob encomenda"
   },
   "2330305": {
     "CNAE": "2330305",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "preparação de massa de concreto e argamassa para construção"
   },
   "2391501": {
@@ -371,12 +371,12 @@ const cnaeIndex = {
   },
   "3250703": {
     "CNAE": "3250703",
-    "Item": "4.14",
+    "Item": "04.14",
     "Descricao": "fabricação de aparelhos e utensílios para correção de defeitos físicos e aparelhos ortopédicos em geral sob encomenda"
   },
   "3250706": {
     "CNAE": "3250706",
-    "Item": "4.14",
+    "Item": "04.14",
     "Descricao": "serviços de prótese dentária"
   },
   "3250709": {
@@ -591,12 +591,12 @@ const cnaeIndex = {
   },
   "3514000": {
     "CNAE": "3514000",
-    "Item": "3.03",
+    "Item": "03.03",
     "Descricao": "distribuição de energia elétrica"
   },
   "3520402": {
     "CNAE": "3520402",
-    "Item": "3.03",
+    "Item": "03.03",
     "Descricao": "distribuição de combustíveis gasosos por redes urbanas"
   },
   "3600602": {
@@ -606,57 +606,57 @@ const cnaeIndex = {
   },
   "3701100": {
     "CNAE": "3701100",
-    "Item": "7.12",
+    "Item": "07.12",
     "Descricao": "gestão de redes de esgoto"
   },
   "3702900": {
     "CNAE": "3702900",
-    "Item": "7.10",
+    "Item": "07.10",
     "Descricao": "atividades relacionadas a esgoto, exceto a gestão de redes"
   },
   "3811400": {
     "CNAE": "3811400",
-    "Item": "7.09",
+    "Item": "07.09",
     "Descricao": "coleta de resíduos não-perigosos"
   },
   "3812200": {
     "CNAE": "3812200",
-    "Item": "7.09",
+    "Item": "07.09",
     "Descricao": "coleta de resíduos perigosos"
   },
   "3821100": {
     "CNAE": "3821100",
-    "Item": "7.12",
+    "Item": "07.12",
     "Descricao": "tratamento e disposição de resíduos não-perigosos"
   },
   "3822000": {
     "CNAE": "3822000",
-    "Item": "7.12",
+    "Item": "07.12",
     "Descricao": "tratamento e disposição de resíduos perigosos"
   },
   "3831901": {
     "CNAE": "3831901",
-    "Item": "7.09",
+    "Item": "07.09",
     "Descricao": "recuperação de sucatas de alumínio"
   },
   "3831999": {
     "CNAE": "3831999",
-    "Item": "7.09",
+    "Item": "07.09",
     "Descricao": "recuperação de materiais metálicos, exceto alumínio"
   },
   "3832700": {
     "CNAE": "3832700",
-    "Item": "7.09",
+    "Item": "07.09",
     "Descricao": "recuperação de materiais plásticos"
   },
   "3839401": {
     "CNAE": "3839401",
-    "Item": "7.09",
+    "Item": "07.09",
     "Descricao": "usinas de compostagem"
   },
   "3839499": {
     "CNAE": "3839499",
-    "Item": "7.09",
+    "Item": "07.09",
     "Descricao": "recuperação de materiais não especificados anteriormente"
   },
   "3900500": {
@@ -666,37 +666,37 @@ const cnaeIndex = {
   },
   "4120400": {
     "CNAE": "4120400",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "construção de edifícios"
   },
   "4211101": {
     "CNAE": "4211101",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "construção de rodovias e ferrovias"
   },
   "4211102": {
     "CNAE": "4211102",
-    "Item": "7.05",
+    "Item": "07.05",
     "Descricao": "pintura para sinalizaçãoem pistas rodoviarias e aeroportos"
   },
   "4212000": {
     "CNAE": "4212000",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "construção de obras-de-arte especiais"
   },
   "4213800": {
     "CNAE": "4213800",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "obras de urbanização - ruas, praças e calçadas"
   },
   "4221901": {
     "CNAE": "4221901",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "construção de barragens e represas para geração de energia elétrica"
   },
   "4221902": {
     "CNAE": "4221902",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "construção de estações e redes de distribuição de energia elétrica"
   },
   "4221903": {
@@ -706,7 +706,7 @@ const cnaeIndex = {
   },
   "4221904": {
     "CNAE": "4221904",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "construção de estações e redes de telecomunicações"
   },
   "4221905": {
@@ -716,77 +716,77 @@ const cnaeIndex = {
   },
   "4222701": {
     "CNAE": "4222701",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "construção de redes de abastecimento de água, coleta de esgoto e construções correlatas, exceto obras de irrigação"
   },
   "4222702": {
     "CNAE": "4222702",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "obras de irrigação"
   },
   "4223500": {
     "CNAE": "4223500",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "construção de redes de transportes por dutos, exceto para água e esgoto"
   },
   "4291000": {
     "CNAE": "4291000",
-    "Item": "7.16",
+    "Item": "07.16",
     "Descricao": "obras portuárias, marítimas e fluviais"
   },
   "4292801": {
     "CNAE": "4292801",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "montagem de estruturas metálicas"
   },
   "4292802": {
     "CNAE": "4292802",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "obras de montagem industrial"
   },
   "4299501": {
     "CNAE": "4299501",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "construção de instalações esportivas e recreativas"
   },
   "4299599": {
     "CNAE": "4299599",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "outras obras de engenharia civil não especificadas anteriormente"
   },
   "4311801": {
     "CNAE": "4311801",
-    "Item": "7.04",
+    "Item": "07.04",
     "Descricao": "demolição de edifícios e outras estruturas"
   },
   "4311802": {
     "CNAE": "4311802",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "preparação de canteiro e limpeza de terreno"
   },
   "4312600": {
     "CNAE": "4312600",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "perfurações e sondagens"
   },
   "4313400": {
     "CNAE": "4313400",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "obras de terraplenagem"
   },
   "4319300": {
     "CNAE": "4319300",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "serviços de preparação do terreno não especificados anteriormente"
   },
   "4321500": {
     "CNAE": "4321500",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "instalação e manutenção elétrica"
   },
   "4322301": {
     "CNAE": "4322301",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "instalações hidráulicas, sanitárias e de gás"
   },
   "4322302": {
@@ -796,7 +796,7 @@ const cnaeIndex = {
   },
   "4322303": {
     "CNAE": "4322303",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "instalações de sistema de prevenção contra incêndio"
   },
   "4329101": {
@@ -811,7 +811,7 @@ const cnaeIndex = {
   },
   "4329103": {
     "CNAE": "4329103",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "instalação, manutenção e reparação de elevadores, escadas e esteiras rolantes"
   },
   "4329104": {
@@ -821,52 +821,52 @@ const cnaeIndex = {
   },
   "4329105": {
     "CNAE": "4329105",
-    "Item": "7.06",
+    "Item": "07.06",
     "Descricao": "tratamentos térmicos, acústicos ou de vibração"
   },
   "4329199": {
     "CNAE": "4329199",
-    "Item": "7.15",
+    "Item": "07.15",
     "Descricao": "outras obras de instalações em construções não especificadas anteriormente"
   },
   "4330401": {
     "CNAE": "4330401",
-    "Item": "7.08",
+    "Item": "07.08",
     "Descricao": "impermeabilização em obras de engenharia civil"
   },
   "4330402": {
     "CNAE": "4330402",
-    "Item": "7.06",
+    "Item": "07.06",
     "Descricao": "instalação de portas, janelas, tetos, divisórias e armários embutidos de qualquer material"
   },
   "4330403": {
     "CNAE": "4330403",
-    "Item": "7.06",
+    "Item": "07.06",
     "Descricao": "obras de acabamento em gesso e estuque"
   },
   "4330404": {
     "CNAE": "4330404",
-    "Item": "7.05",
+    "Item": "07.05",
     "Descricao": "serviços de pintura de edifícios em geral"
   },
   "4330405": {
     "CNAE": "4330405",
-    "Item": "7.06",
+    "Item": "07.06",
     "Descricao": "aplicação de revestimentos e de resinas em interiores e exteriores"
   },
   "4330499": {
     "CNAE": "4330499",
-    "Item": "7.07",
+    "Item": "07.07",
     "Descricao": "outras obras de acabamento da construção"
   },
   "4391600": {
     "CNAE": "4391600",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "obras de fundações"
   },
   "4399101": {
     "CNAE": "4399101",
-    "Item": "7.17",
+    "Item": "07.17",
     "Descricao": "administração de obras"
   },
   "4399102": {
@@ -876,7 +876,7 @@ const cnaeIndex = {
   },
   "4399103": {
     "CNAE": "4399103",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "obras de alvenaria"
   },
   "4399104": {
@@ -886,12 +886,12 @@ const cnaeIndex = {
   },
   "4399105": {
     "CNAE": "4399105",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "perfuração e construção de poços de água"
   },
   "4399199": {
     "CNAE": "4399199",
-    "Item": "7.02",
+    "Item": "07.02",
     "Descricao": "serviços especializados para construção não especificados anteriormente"
   },
   "4512901": {
@@ -1031,7 +1031,7 @@ const cnaeIndex = {
   },
   "4771702": {
     "CNAE": "4771702",
-    "Item": "4.07",
+    "Item": "04.07",
     "Descricao": "comércio varejista de produtos farmacêuticos, com manipulação de fórmulas"
   },
   "4911600": {
@@ -1076,12 +1076,12 @@ const cnaeIndex = {
   },
   "4929903": {
     "CNAE": "4929903",
-    "Item": "9.02",
+    "Item": "09.02",
     "Descricao": "organização de excursões em veículos rodoviários próprios, municipal"
   },
   "4929904": {
     "CNAE": "4929904",
-    "Item": "9.02",
+    "Item": "09.02",
     "Descricao": "organização de excursões em veículos rodoviários próprios, intermunicipal, interestadual e internacional"
   },
   "4929999": {
@@ -1106,7 +1106,7 @@ const cnaeIndex = {
   },
   "4940000": {
     "CNAE": "4940000",
-    "Item": "3.03",
+    "Item": "03.03",
     "Descricao": "transporte dutoviário"
   },
   "4950700": {
@@ -1291,37 +1291,37 @@ const cnaeIndex = {
   },
   "5510801": {
     "CNAE": "5510801",
-    "Item": "9.01",
+    "Item": "09.01",
     "Descricao": "hotéis"
   },
   "5510802": {
     "CNAE": "5510802",
-    "Item": "9.01",
+    "Item": "09.01",
     "Descricao": "apart-hotéis"
   },
   "5510803": {
     "CNAE": "5510803",
-    "Item": "9.01",
+    "Item": "09.01",
     "Descricao": "motéis"
   },
   "5590601": {
     "CNAE": "5590601",
-    "Item": "9.01",
+    "Item": "09.01",
     "Descricao": "albergues, exceto assistenciais"
   },
   "5590602": {
     "CNAE": "5590602",
-    "Item": "9.01",
+    "Item": "09.01",
     "Descricao": "campings"
   },
   "5590603": {
     "CNAE": "5590603",
-    "Item": "9.01",
+    "Item": "09.01",
     "Descricao": "pensões (alojamento)"
   },
   "5590699": {
     "CNAE": "5590699",
-    "Item": "9.01",
+    "Item": "09.01",
     "Descricao": "outros alojamentos não especificados anteriormente"
   },
   "5620102": {
@@ -1426,42 +1426,42 @@ const cnaeIndex = {
   },
   "6201501": {
     "CNAE": "6201501",
-    "Item": "1.04",
+    "Item": "01.04",
     "Descricao": "desenvolvimento de programas de computador sob encomenda"
   },
   "6201502": {
     "CNAE": "6201502",
-    "Item": "1.08",
+    "Item": "01.08",
     "Descricao": "web design"
   },
   "6202300": {
     "CNAE": "6202300",
-    "Item": "1.04",
+    "Item": "01.04",
     "Descricao": "desenvolvimento e licenciamento de programas de computador customizáveis"
   },
   "6203100": {
     "CNAE": "6203100",
-    "Item": "1.05",
+    "Item": "01.05",
     "Descricao": "desenvolvimento e licenciamento de programas de computador não-customizáveis"
   },
   "6204000": {
     "CNAE": "6204000",
-    "Item": "1.06",
+    "Item": "01.06",
     "Descricao": "consultoria em tecnologia da informação"
   },
   "6209100": {
     "CNAE": "6209100",
-    "Item": "1.07",
+    "Item": "01.07",
     "Descricao": "suporte técnico, manutenção e outros serviços em tecnologia da informação"
   },
   "6311900": {
     "CNAE": "6311900",
-    "Item": "1.03",
+    "Item": "01.03",
     "Descricao": "tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet"
   },
   "6319400": {
     "CNAE": "6319400",
-    "Item": "1.09",
+    "Item": "01.09",
     "Descricao": "portais, provedores de conteúdo e outros serviços de informação na internet"
   },
   "6391700": {
@@ -1666,7 +1666,7 @@ const cnaeIndex = {
   },
   "6520100": {
     "CNAE": "6520100",
-    "Item": "4.23",
+    "Item": "04.23",
     "Descricao": "sociedade seguradora seguros saúde"
   },
   "6530800": {
@@ -1686,7 +1686,7 @@ const cnaeIndex = {
   },
   "6550200": {
     "CNAE": "6550200",
-    "Item": "4.22",
+    "Item": "04.22",
     "Descricao": "planos de saúde"
   },
   "6611801": {
@@ -1841,22 +1841,22 @@ const cnaeIndex = {
   },
   "7111100": {
     "CNAE": "7111100",
-    "Item": "7.01",
+    "Item": "07.01",
     "Descricao": "Serviços de arquitetura"
   },
   "7112000": {
     "CNAE": "7112000",
-    "Item": "7.01",
+    "Item": "07.01",
     "Descricao": "serviços de engenharia"
   },
   "7119701": {
     "CNAE": "7119701",
-    "Item": "7.18",
+    "Item": "07.18",
     "Descricao": "Serviços de cartografia, topografia e geodésia"
   },
   "7119702": {
     "CNAE": "7119702",
-    "Item": "7.18",
+    "Item": "07.18",
     "Descricao": "atividades de estudos geológicos"
   },
   "7119703": {
@@ -1871,7 +1871,7 @@ const cnaeIndex = {
   },
   "7119799": {
     "CNAE": "7119799",
-    "Item": "7.18",
+    "Item": "07.18",
     "Descricao": "atividades técnicas relacionadas à engenharia e arquitetura não especificadas anteriormente"
   },
   "7120100": {
@@ -1881,12 +1881,12 @@ const cnaeIndex = {
   },
   "7210000": {
     "CNAE": "7210000",
-    "Item": "2.01",
+    "Item": "02.01",
     "Descricao": "pesquisa e desenvolvimento experimental em ciências físicas e naturais"
   },
   "7220700": {
     "CNAE": "7220700",
-    "Item": "2.01",
+    "Item": "02.01",
     "Descricao": "pesquisa e desenvolvimento experimental em ciências sociais e humanas"
   },
   "7311400": {
@@ -1926,7 +1926,7 @@ const cnaeIndex = {
   },
   "7320300": {
     "CNAE": "7320300",
-    "Item": "2.01",
+    "Item": "02.01",
     "Descricao": "pesquisas de mercado e de opinião pública"
   },
   "7410202": {
@@ -2001,17 +2001,17 @@ const cnaeIndex = {
   },
   "7500100": {
     "CNAE": "7500100",
-    "Item": "5.01",
+    "Item": "05.01",
     "Descricao": "atividades veterinárias"
   },
   "7732202": {
     "CNAE": "7732202",
-    "Item": "3.04",
+    "Item": "03.04",
     "Descricao": "aluguel de andaimes"
   },
   "7739003": {
     "CNAE": "7739003",
-    "Item": "3.04",
+    "Item": "03.04",
     "Descricao": "aluguel de palcos, coberturas e outras estruturas de uso temporário, exceto andaimes"
   },
   "7740300": {
@@ -2036,17 +2036,17 @@ const cnaeIndex = {
   },
   "7911200": {
     "CNAE": "7911200",
-    "Item": "9.02",
+    "Item": "09.02",
     "Descricao": "agências de viagens"
   },
   "7912100": {
     "CNAE": "7912100",
-    "Item": "9.03",
+    "Item": "09.03",
     "Descricao": "operadores turísticos"
   },
   "7990200": {
     "CNAE": "7990200",
-    "Item": "9.02",
+    "Item": "09.02",
     "Descricao": "serviços de reservas e outros serviços de turismo não especificados anteriormente"
   },
   "8011101": {
@@ -2056,7 +2056,7 @@ const cnaeIndex = {
   },
   "8011102": {
     "CNAE": "8011102",
-    "Item": "5.08",
+    "Item": "05.08",
     "Descricao": "serviços de adestramento de cães de guarda"
   },
   "8012900": {
@@ -2086,22 +2086,22 @@ const cnaeIndex = {
   },
   "8121400": {
     "CNAE": "8121400",
-    "Item": "7.10",
+    "Item": "07.10",
     "Descricao": "limpeza em prédios e em domicílios"
   },
   "8122200": {
     "CNAE": "8122200",
-    "Item": "7.13",
+    "Item": "07.13",
     "Descricao": "imunização e controle de pragas urbanas"
   },
   "8129000": {
     "CNAE": "8129000",
-    "Item": "7.10",
+    "Item": "07.10",
     "Descricao": "atividades de limpeza não especificadas anteriormente"
   },
   "8130300": {
     "CNAE": "8130300",
-    "Item": "7.01",
+    "Item": "07.01",
     "Descricao": "atividades paisagísticas"
   },
   "8211300": {
@@ -2131,7 +2131,7 @@ const cnaeIndex = {
   },
   "8230002": {
     "CNAE": "8230002",
-    "Item": "3.02",
+    "Item": "03.02",
     "Descricao": "casas de festas e eventos"
   },
   "8291100": {
@@ -2186,287 +2186,287 @@ const cnaeIndex = {
   },
   "8511200": {
     "CNAE": "8511200",
-    "Item": "8.01",
+    "Item": "08.01",
     "Descricao": "educação infantil - creche"
   },
   "8512100": {
     "CNAE": "8512100",
-    "Item": "8.01",
+    "Item": "08.01",
     "Descricao": "educação infantil - pré-escola"
   },
   "8513900": {
     "CNAE": "8513900",
-    "Item": "8.01",
+    "Item": "08.01",
     "Descricao": "ensino fundamental"
   },
   "8520100": {
     "CNAE": "8520100",
-    "Item": "8.01",
+    "Item": "08.01",
     "Descricao": "ensino médio"
   },
   "8531700": {
     "CNAE": "8531700",
-    "Item": "8.01",
+    "Item": "08.01",
     "Descricao": "educação superior - graduação"
   },
   "8532500": {
     "CNAE": "8532500",
-    "Item": "8.01",
+    "Item": "08.01",
     "Descricao": "educação superior - graduação e pós-graduação"
   },
   "8533300": {
     "CNAE": "8533300",
-    "Item": "8.01",
+    "Item": "08.01",
     "Descricao": "educação superior - pós-graduação e extensão"
   },
   "8541400": {
     "CNAE": "8541400",
-    "Item": "8.01",
+    "Item": "08.01",
     "Descricao": "educação profissional de nível técnico"
   },
   "8542200": {
     "CNAE": "8542200",
-    "Item": "8.01",
+    "Item": "08.01",
     "Descricao": "educação profissional de nível tecnológico"
   },
   "8550302": {
     "CNAE": "8550302",
-    "Item": "8.02",
+    "Item": "08.02",
     "Descricao": "atividades de apoio à educação, exceto caixas escolares"
   },
   "8591100": {
     "CNAE": "8591100",
-    "Item": "6.04",
+    "Item": "06.04",
     "Descricao": "Ginástica, dança, esportes, natação, artes marciais e demais atividades físicas. "
   },
   "8592901": {
     "CNAE": "8592901",
-    "Item": "6.04",
+    "Item": "06.04",
     "Descricao": "ensino de dança"
   },
   "8592902": {
     "CNAE": "8592902",
-    "Item": "8.02",
+    "Item": "08.02",
     "Descricao": "ensino de artes cênicas, exceto dança"
   },
   "8592903": {
     "CNAE": "8592903",
-    "Item": "8.02",
+    "Item": "08.02",
     "Descricao": "ensino de música"
   },
   "8592999": {
     "CNAE": "8592999",
-    "Item": "8.02",
+    "Item": "08.02",
     "Descricao": "ensino de arte e cultura não especificado anteriormente"
   },
   "8593700": {
     "CNAE": "8593700",
-    "Item": "8.02",
+    "Item": "08.02",
     "Descricao": "ensino de idiomas"
   },
   "8599601": {
     "CNAE": "8599601",
-    "Item": "8.02",
+    "Item": "08.02",
     "Descricao": "formação de condutores"
   },
   "8599602": {
     "CNAE": "8599602",
-    "Item": "8.02",
+    "Item": "08.02",
     "Descricao": "cursos de pilotagem"
   },
   "8599603": {
     "CNAE": "8599603",
-    "Item": "8.02",
+    "Item": "08.02",
     "Descricao": "treinamento em informática"
   },
   "8599604": {
     "CNAE": "8599604",
-    "Item": "8.02",
+    "Item": "08.02",
     "Descricao": "treinamento em desenvolvimento profissional e gerencial"
   },
   "8599605": {
     "CNAE": "8599605",
-    "Item": "8.02",
+    "Item": "08.02",
     "Descricao": "cursos preparatórios para concursos"
   },
   "8599699": {
     "CNAE": "8599699",
-    "Item": "8.02",
+    "Item": "08.02",
     "Descricao": "outras atividades de ensino não especificadas anteriormente"
   },
   "8610101": {
     "CNAE": "8610101",
-    "Item": "4.03",
+    "Item": "04.03",
     "Descricao": "atividades de atendimento hospitalar, exceto pronto-socorro e unidades para atendimento a urgências"
   },
   "8610102": {
     "CNAE": "8610102",
-    "Item": "4.03",
+    "Item": "04.03",
     "Descricao": "atividades de atendimento em pronto-socorro e unidades hospitalares para atendimento a urgências"
   },
   "8621601": {
     "CNAE": "8621601",
-    "Item": "4.21",
+    "Item": "04.21",
     "Descricao": "uti móvel"
   },
   "8621602": {
     "CNAE": "8621602",
-    "Item": "4.21",
+    "Item": "04.21",
     "Descricao": "serviços móveis de atendimento a urgências, exceto por uti móvel"
   },
   "8622400": {
     "CNAE": "8622400",
-    "Item": "4.21",
+    "Item": "04.21",
     "Descricao": "serviços de remoção de pacientes, exceto os serviços móveis de atendimento a urgências"
   },
   "8630501": {
     "CNAE": "8630501",
-    "Item": "4.03",
+    "Item": "04.03",
     "Descricao": "atividade médica ambulatorial com recursos para realização de procedimentos cirúrgicos"
   },
   "8630502": {
     "CNAE": "8630502",
-    "Item": "4.03",
+    "Item": "04.03",
     "Descricao": "atividade médica ambulatorial com recursos para realização de exames complementares"
   },
   "8630503": {
     "CNAE": "8630503",
-    "Item": "4.01",
+    "Item": "04.01",
     "Descricao": "atividade médica ambulatorial restrita a consultas"
   },
   "8630504": {
     "CNAE": "8630504",
-    "Item": "4.12",
+    "Item": "04.12",
     "Descricao": "atividade odontológica"
   },
   "8630506": {
     "CNAE": "8630506",
-    "Item": "4.03",
+    "Item": "04.03",
     "Descricao": "serviços de vacinação e imunização humana"
   },
   "8630507": {
     "CNAE": "8630507",
-    "Item": "4.18",
+    "Item": "04.18",
     "Descricao": "atividades de reprodução humana assistida"
   },
   "8630599": {
     "CNAE": "8630599",
-    "Item": "4.03",
+    "Item": "04.03",
     "Descricao": "atividades de atenção ambulatorial não especificadas anteriormente"
   },
   "8640201": {
     "CNAE": "8640201",
-    "Item": "4.02",
+    "Item": "04.02",
     "Descricao": "laboratórios de anatomia patológica e citológica"
   },
   "8640202": {
     "CNAE": "8640202",
-    "Item": "4.03",
+    "Item": "04.03",
     "Descricao": "laboratórios clínicos"
   },
   "8640203": {
     "CNAE": "8640203",
-    "Item": "4.03",
+    "Item": "04.03",
     "Descricao": "serviços de diálise e nefrologia"
   },
   "8640204": {
     "CNAE": "8640204",
-    "Item": "4.02",
+    "Item": "04.02",
     "Descricao": "serviços de tomografia"
   },
   "8640205": {
     "CNAE": "8640205",
-    "Item": "4.02",
+    "Item": "04.02",
     "Descricao": "serviços de diagnóstico por imagem com uso de radiação ionizante, exceto tomografia"
   },
   "8640206": {
     "CNAE": "8640206",
-    "Item": "4.02",
+    "Item": "04.02",
     "Descricao": "serviços de ressonância magnética"
   },
   "8640207": {
     "CNAE": "8640207",
-    "Item": "4.02",
+    "Item": "04.02",
     "Descricao": "serviços de diagnóstico por imagem sem uso de radiação ionizante, exceto ressonância magnética"
   },
   "8640208": {
     "CNAE": "8640208",
-    "Item": "4.02",
+    "Item": "04.02",
     "Descricao": "serviços de diagnóstico por registro gráfico - ecg, eeg e outros exames análogos"
   },
   "8640209": {
     "CNAE": "8640209",
-    "Item": "4.02",
+    "Item": "04.02",
     "Descricao": "serviços de diagnóstico por métodos ópticos - endoscopia e outros exames análogos"
   },
   "8640210": {
     "CNAE": "8640210",
-    "Item": "4.02",
+    "Item": "04.02",
     "Descricao": "serviços de quimioterapia"
   },
   "8640211": {
     "CNAE": "8640211",
-    "Item": "4.02",
+    "Item": "04.02",
     "Descricao": "serviços de radioterapia"
   },
   "8640212": {
     "CNAE": "8640212",
-    "Item": "4.09",
+    "Item": "04.09",
     "Descricao": "serviços de hemoterapia"
   },
   "8640213": {
     "CNAE": "8640213",
-    "Item": "4.03",
+    "Item": "04.03",
     "Descricao": "serviços de litotripsia"
   },
   "8640214": {
     "CNAE": "8640214",
-    "Item": "4.19",
+    "Item": "04.19",
     "Descricao": "serviços de bancos de células e tecidos humanos"
   },
   "8640299": {
     "CNAE": "8640299",
-    "Item": "4.08",
+    "Item": "04.08",
     "Descricao": "atividades de serviços de complementação diagnóstica e terapêutica não especificadas anteriormente"
   },
   "8650001": {
     "CNAE": "8650001",
-    "Item": "4.06",
+    "Item": "04.06",
     "Descricao": "atividades de enfermagem"
   },
   "8650002": {
     "CNAE": "8650002",
-    "Item": "4.10",
+    "Item": "04.10",
     "Descricao": "atividades de profissionais da nutrição"
   },
   "8650003": {
     "CNAE": "8650003",
-    "Item": "4.16",
+    "Item": "04.16",
     "Descricao": "atividades de psicologia e psicanálise"
   },
   "8650004": {
     "CNAE": "8650004",
-    "Item": "4.08",
+    "Item": "04.08",
     "Descricao": "atividades de fisioterapia"
   },
   "8650005": {
     "CNAE": "8650005",
-    "Item": "4.08",
+    "Item": "04.08",
     "Descricao": "atividades de terapia ocupacional"
   },
   "8650006": {
     "CNAE": "8650006",
-    "Item": "4.08",
+    "Item": "04.08",
     "Descricao": "atividades de fonoaudiologia"
   },
   "8650007": {
     "CNAE": "8650007",
-    "Item": "4.09",
+    "Item": "04.09",
     "Descricao": "atividades de terapia de nutrição enteral e parenteral"
   },
   "8650099": {
     "CNAE": "8650099",
-    "Item": "4.04",
+    "Item": "04.04",
     "Descricao": "atividades de profissionais da área de saúde não especificadas anteriormente"
   },
   "8660700": {
@@ -2476,77 +2476,77 @@ const cnaeIndex = {
   },
   "8690901": {
     "CNAE": "8690901",
-    "Item": "4.09",
+    "Item": "04.09",
     "Descricao": "atividades de práticas integrativas e complementares em saúde humana"
   },
   "8690902": {
     "CNAE": "8690902",
-    "Item": "4.19",
+    "Item": "04.19",
     "Descricao": "atividades de bancos de leite humano"
   },
   "8690903": {
     "CNAE": "8690903",
-    "Item": "4.05",
+    "Item": "04.05",
     "Descricao": "atividades de acupuntura"
   },
   "8690904": {
     "CNAE": "8690904",
-    "Item": "6.01",
+    "Item": "06.01",
     "Descricao": "atividades de podologia"
   },
   "8690999": {
     "CNAE": "8690999",
-    "Item": "4.09",
+    "Item": "04.09",
     "Descricao": "outras atividades de atenção à saúde humana não especificadas anteriormente"
   },
   "8711501": {
     "CNAE": "8711501",
-    "Item": "4.17",
+    "Item": "04.17",
     "Descricao": "clínicas e residências geriátricas"
   },
   "8711502": {
     "CNAE": "8711502",
-    "Item": "4.17",
+    "Item": "04.17",
     "Descricao": "instituições de longa permanência para idosos"
   },
   "8711503": {
     "CNAE": "8711503",
-    "Item": "4.09",
+    "Item": "04.09",
     "Descricao": "atividades de assistência a deficientes físicos, imunodeprimidos e convalescentes"
   },
   "8711504": {
     "CNAE": "8711504",
-    "Item": "4.09",
+    "Item": "04.09",
     "Descricao": "centros de apoio a pacientes com câncer e com aids"
   },
   "8711505": {
     "CNAE": "8711505",
-    "Item": "4.17",
+    "Item": "04.17",
     "Descricao": "condomínios residenciais para idosos"
   },
   "8712300": {
     "CNAE": "8712300",
-    "Item": "4.21",
+    "Item": "04.21",
     "Descricao": "atividades de fornecimento de infra-estrutura de apoio e assistência a paciente no domicílio"
   },
   "8720401": {
     "CNAE": "8720401",
-    "Item": "4.17",
+    "Item": "04.17",
     "Descricao": "atividades de centros de assistência psicossocial"
   },
   "8720499": {
     "CNAE": "8720499",
-    "Item": "4.09",
+    "Item": "04.09",
     "Descricao": "atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência química e grupos similares não especificadas anteriormente"
   },
   "8730101": {
     "CNAE": "8730101",
-    "Item": "4.17",
+    "Item": "04.17",
     "Descricao": "orfanatos"
   },
   "8730102": {
     "CNAE": "8730102",
-    "Item": "4.17",
+    "Item": "04.17",
     "Descricao": "albergues assistenciais"
   },
   "8730199": {
@@ -2606,7 +2606,7 @@ const cnaeIndex = {
   },
   "9003500": {
     "CNAE": "9003500",
-    "Item": "3.02",
+    "Item": "03.02",
     "Descricao": "gestão de espaços para artes cênicas, espetáculos e outras atividades artísticas"
   },
   "9101500": {
@@ -2621,7 +2621,7 @@ const cnaeIndex = {
   },
   "9102302": {
     "CNAE": "9102302",
-    "Item": "7.05",
+    "Item": "07.05",
     "Descricao": "restauração e conservação de lugares e prédios históricos"
   },
   "9103100": {
@@ -2646,7 +2646,7 @@ const cnaeIndex = {
   },
   "9311500": {
     "CNAE": "9311500",
-    "Item": "3.02",
+    "Item": "03.02",
     "Descricao": "gestão de instalações de esportes"
   },
   "9312300": {
@@ -2656,7 +2656,7 @@ const cnaeIndex = {
   },
   "9313100": {
     "CNAE": "9313100",
-    "Item": "6.05",
+    "Item": "06.05",
     "Descricao": " Centros de emagrecimento, spa e congêneres. "
   },
   "9319101": {
@@ -2771,12 +2771,12 @@ const cnaeIndex = {
   },
   "9602501": {
     "CNAE": "9602501",
-    "Item": "6.01",
+    "Item": "06.01",
     "Descricao": "cabeleireiros, manicure e pedicure"
   },
   "9602502": {
     "CNAE": "9602502",
-    "Item": "6.02",
+    "Item": "06.02",
     "Descricao": "atividades de estética e outros serviços de cuidados com a beleza"
   },
   "9603301": {
@@ -2821,22 +2821,22 @@ const cnaeIndex = {
   },
   "9609205": {
     "CNAE": "9609205",
-    "Item": "6.03",
+    "Item": "06.03",
     "Descricao": "atividades de sauna e banhos"
   },
   "9609206": {
     "CNAE": "9609206",
-    "Item": "6.06",
+    "Item": "06.06",
     "Descricao": "serviços de tatuagem e colocação de piercing"
   },
   "9609207": {
     "CNAE": "9609207",
-    "Item": "5.08",
+    "Item": "05.08",
     "Descricao": "alojamento de animais domésticos"
   },
   "9609208": {
     "CNAE": "9609208",
-    "Item": "5.08",
+    "Item": "05.08",
     "Descricao": "higiene e embelezamento de animais domésticos"
   },
   "9609299": {
@@ -2848,211 +2848,6 @@ const cnaeIndex = {
     "CNAE": "9700500",
     "Item": "17.05",
     "Descricao": "serviços domésticos"
-  },
-  "9900900": {
-    "CNAE": "9900900",
-    "Item": "12.15",
-    "Descricao": "desfiles de blocos carnavalescos ou folclóricos, trios elétricos e congêneres."
-  },
-  "9900901": {
-    "CNAE": "9900901",
-    "Item": "14.07",
-    "Descricao": "colocação de molduras e congêneres."
-  },
-  "9900902": {
-    "CNAE": "9900902",
-    "Item": "11.03",
-    "Descricao": "escolta, inclusive de veículos e cargas"
-  },
-  "9900903": {
-    "CNAE": "9900903",
-    "Item": "1.01",
-    "Descricao": "análise e desenvolvimento de sistemas"
-  },
-  "9900904": {
-    "CNAE": "9900904",
-    "Item": "1.02",
-    "Descricao": "programação"
-  },
-  "9900905": {
-    "CNAE": "9900905",
-    "Item": "15.03",
-    "Descricao": "locação e manutenção de cofres particulares, de terminais eletrônicos, de terminais de atendimento e de bens e equipamentos em geral."
-  },
-  "9900906": {
-    "CNAE": "9900906",
-    "Item": "15.04",
-    "Descricao": "Fornecimento ou emissão de atestados em geral, inclusive atestado de idoneidade, atestado de capacidade financeira e congêneres."
-  },
-  "9900907": {
-    "CNAE": "9900907",
-    "Item": "15.05",
-    "Descricao": "Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no cadastro de emitentes de cheques sem fundos – ccf ou em quaisquer outros bancos cadastrais."
-  },
-  "9900908": {
-    "CNAE": "9900908",
-    "Item": "15.06",
-    "Descricao": "Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicação com outra agência ou com a administração central; licenciamento eletrônico de veículos; transferência de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia."
-  },
-  "9900909": {
-    "CNAE": "9900909",
-    "Item": "15.07",
-    "Descricao": "Acesso, movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo."
-  },
-  "9900910": {
-    "CNAE": "9900910",
-    "Item": "15.11",
-    "Descricao": "Devolução de títulos, protesto de títulos, sustação de protesto, manutenção de títulos, reapresentação de títulos, e demais serviços a eles relacionados."
-  },
-  "9900911": {
-    "CNAE": "9900911",
-    "Item": "15.14",
-    "Descricao": "Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, cartão de débito, cartão salário e congêneres."
-  },
-  "9900912": {
-    "CNAE": "9900912",
-    "Item": "15.15",
-    "Descricao": "Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento."
-  },
-  "9900913": {
-    "CNAE": "9900913",
-    "Item": "15.16",
-    "Descricao": "Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral."
-  },
-  "9900914": {
-    "CNAE": "9900914",
-    "Item": "15.17",
-    "Descricao": "Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, avulso ou por talão."
-  },
-  "9900915": {
-    "CNAE": "9900915",
-    "Item": "10.04",
-    "Descricao": "agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring)."
-  },
-  "9900916": {
-    "CNAE": "9900916",
-    "Item": "17.17",
-    "Descricao": "atuária e cálculos técnicos de qualquer natureza."
-  },
-  "9900917": {
-    "CNAE": "9900917",
-    "Item": "3.02",
-    "Descricao": "cessão de direito de uso de marcas e de sinais de propaganda."
-  },
-  "9900918": {
-    "CNAE": "9900918",
-    "Item": "17.03",
-    "Descricao": "planejamento, coordenação, programação ou organização técnica, financeira ou administrativa."
-  },
-  "9900919": {
-    "CNAE": "9900919",
-    "Item": "17.16",
-    "Descricao": "Análise de organização e métodos."
-  },
-  "9900920": {
-    "CNAE": "9900920",
-    "Item": "7.03",
-    "Descricao": "elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros, relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia."
-  },
-  "9900921": {
-    "CNAE": "9900921",
-    "Item": "17.20",
-    "Descricao": "consultoria na área de estatísticas"
-  },
-  "9900922": {
-    "CNAE": "9900922",
-    "Item": "5.02",
-    "Descricao": "hospitais, clínicas, ambulatórios, prontos-socorros e congêneres, na área veterinária"
-  },
-  "9900923": {
-    "CNAE": "9900923",
-    "Item": "5.03",
-    "Descricao": "laboratórios de análise na área veterinária"
-  },
-  "9900924": {
-    "CNAE": "9900924",
-    "Item": "5.05",
-    "Descricao": "bancos de sangue e de órgãos e congêneres"
-  },
-  "9900925": {
-    "CNAE": "9900925",
-    "Item": "5.06",
-    "Descricao": "coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie"
-  },
-  "9900926": {
-    "CNAE": "9900926",
-    "Item": "5.07",
-    "Descricao": "unidade de atendimento, assistência ou tratamento móvel e congêneres"
-  },
-  "9900927": {
-    "CNAE": "9900927",
-    "Item": "5.09",
-    "Descricao": "planos de atendimento e assistência médico-veterinária."
-  },
-  "9900928": {
-    "CNAE": "9900928",
-    "Item": "17.07",
-    "Descricao": "franquia (franchising)."
-  },
-  "9900929": {
-    "CNAE": "9900929",
-    "Item": "17.23",
-    "Descricao": "apresentação de palestras, conferências, seminários e congêneres"
-  },
-  "9900930": {
-    "CNAE": "9900930",
-    "Item": "4.20",
-    "Descricao": "coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie"
-  },
-  "9900931": {
-    "CNAE": "9900931",
-    "Item": "4.15",
-    "Descricao": "psicanálise"
-  },
-  "9900932": {
-    "CNAE": "9900932",
-    "Item": "4.11",
-    "Descricao": "obstetrícia"
-  },
-  "9900933": {
-    "CNAE": "9900933",
-    "Item": "4.13",
-    "Descricao": "ortóptica"
-  },
-  "9900934": {
-    "CNAE": "9900934",
-    "Item": "12.01",
-    "Descricao": "espetáculos teatrais."
-  },
-  "9900935": {
-    "CNAE": "9900935",
-    "Item": "12.16",
-    "Descricao": "exibição de filmes, entrevistas, musicais, espetáculos, shows, concertos, desfiles, óperas, competições esportivas, de destreza intelectual ou congêneres."
-  },
-  "9900936": {
-    "CNAE": "9900936",
-    "Item": "12.03",
-    "Descricao": "espetáculos circenses"
-  },
-  "9900937": {
-    "CNAE": "9900937",
-    "Item": "12.04",
-    "Descricao": "programas de auditório"
-  },
-  "9900938": {
-    "CNAE": "9900938",
-    "Item": "37.01",
-    "Descricao": "serviços de artistas, atletas, modelos e manequins"
-  },
-  "9900939": {
-    "CNAE": "9900939",
-    "Item": "12.12",
-    "Descricao": "execução de música."
-  },
-  "9900940": {
-    "CNAE": "9900940",
-    "Item": "12.08",
-    "Descricao": "Feiras, exposições, congressos e congêneres."
   }
 };
 

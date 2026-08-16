@@ -1,310 +1,310 @@
 const servicos = {
-    "1.01": {
-        "Codigo": "1.01",
+    "01.01": {
+        "Codigo": "01.01",
         "Descricao": "Análise e desenvolvimento de sistemas."
     },
-    "1.02": {
-        "Codigo": "1.02",
+    "01.02": {
+        "Codigo": "01.02",
         "Descricao": "Programação."
     },
-    "1.03": {
-        "Codigo": "1.03",
+    "01.03": {
+        "Codigo": "01.03",
         "Descricao": "Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres. (Redação dada pela Lei Complementar nº 157, de 2016)"
     },
-    "1.04": {
-        "Codigo": "1.04",
+    "01.04": {
+        "Codigo": "01.04",
         "Descricao": "Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres. (Redação dada pela Lei Complementar nº 157, de 2016)"
     },
-    "1.05": {
-        "Codigo": "1.05",
+    "01.05": {
+        "Codigo": "01.05",
         "Descricao": "Licenciamento ou cessão de direito de uso de programas de computação."
     },
-    "1.06": {
-        "Codigo": "1.06",
+    "01.06": {
+        "Codigo": "01.06",
         "Descricao": "Assessoria e consultoria em informática."
     },
-    "1.07": {
-        "Codigo": "1.07",
+    "01.07": {
+        "Codigo": "01.07",
         "Descricao": "Suporte técnico em informática, inclusive instalação, configuração e manutenção de programas de computação e bancos de dados."
     },
-    "1.08": {
-        "Codigo": "1.08",
+    "01.08": {
+        "Codigo": "01.08",
         "Descricao": "Planejamento, confecção, manutenção e atualização de páginas eletrônicas."
     },
-    "1.09": {
-        "Codigo": "1.09",
+    "01.09": {
+        "Codigo": "01.09",
         "Descricao": "Disponibilização, sem cessão definitiva, de conteúdos de áudio, vídeo, imagem e texto por meio da internet, respeitada a imunidade de livros, jornais e periódicos (exceto a distribuição de conteúdos pelas prestadoras de Serviço de Acesso Condicionado, de que trata a Lei no 12.485, de 12 de setembro de 2011, sujeita ao ICMS).  (Incluído pela Lei Complementar nº 157, de 2016)"
     },
-    "2.01": {
-        "Codigo": "2.01",
+    "02.01": {
+        "Codigo": "02.01",
         "Descricao": "Serviços de pesquisas e desenvolvimento de qualquer natureza."
     },
-    "3.01": {
-        "Codigo": "3.01",
+    "03.01": {
+        "Codigo": "03.01",
         "Descricao": "Cessão de direito de uso de marcas e de sinais de propaganda."
     },
-    "3.02": {
-        "Codigo": "3.02",
+    "03.02": {
+        "Codigo": "03.02",
         "Descricao": "Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza."
     },
-    "3.03": {
-        "Codigo": "3.03",
+    "03.03": {
+        "Codigo": "03.03",
         "Descricao": "Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza."
     },
-    "3.04": {
-        "Codigo": "3.04",
+    "03.04": {
+        "Codigo": "03.04",
         "Descricao": "Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário."
     },
-    "4.01": {
-        "Codigo": "4.01",
+    "04.01": {
+        "Codigo": "04.01",
         "Descricao": "Medicina e biomedicina."
     },
-    "4.02": {
-        "Codigo": "4.02",
+    "04.02": {
+        "Codigo": "04.02",
         "Descricao": "Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultra-sonografia, ressonância magnética, radiologia, tomografia e congêneres."
     },
-    "4.03": {
-        "Codigo": "4.03",
+    "04.03": {
+        "Codigo": "04.03",
         "Descricao": "Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres."
     },
-    "4.04": {
-        "Codigo": "4.04",
+    "04.04": {
+        "Codigo": "04.04",
         "Descricao": "Instrumentação cirúrgica."
     },
-    "4.05": {
-        "Codigo": "4.05",
+    "04.05": {
+        "Codigo": "04.05",
         "Descricao": "Acupuntura."
     },
-    "4.06": {
-        "Codigo": "4.06",
+    "04.06": {
+        "Codigo": "04.06",
         "Descricao": "Enfermagem, inclusive serviços auxiliares."
     },
-    "4.07": {
-        "Codigo": "4.07",
+    "04.07": {
+        "Codigo": "04.07",
         "Descricao": "Serviços farmacêuticos."
     },
-    "4.08": {
-        "Codigo": "4.08",
+    "04.08": {
+        "Codigo": "04.08",
         "Descricao": "Terapia ocupacional, fisioterapia e fonoaudiologia."
     },
-    "4.09": {
-        "Codigo": "4.09",
+    "04.09": {
+        "Codigo": "04.09",
         "Descricao": "Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental."
     },
-    "4.1": {
-        "Codigo": "4.1",
+    "04.10": {
+        "Codigo": "04.10",
         "Descricao": "Nutrição."
     },
-    "4.11": {
-        "Codigo": "4.11",
+    "04.11": {
+        "Codigo": "04.11",
         "Descricao": "Obstetrícia."
     },
-    "4.12": {
-        "Codigo": "4.12",
+    "04.12": {
+        "Codigo": "04.12",
         "Descricao": "Odontologia."
     },
-    "4.13": {
-        "Codigo": "4.13",
+    "04.13": {
+        "Codigo": "04.13",
         "Descricao": "Ortóptica."
     },
-    "4.14": {
-        "Codigo": "4.14",
+    "04.14": {
+        "Codigo": "04.14",
         "Descricao": "Próteses sob encomenda."
     },
-    "4.15": {
-        "Codigo": "4.15",
+    "04.15": {
+        "Codigo": "04.15",
         "Descricao": "Psicanálise."
     },
-    "4.16": {
-        "Codigo": "4.16",
+    "04.16": {
+        "Codigo": "04.16",
         "Descricao": "Psicologia."
     },
-    "4.17": {
-        "Codigo": "4.17",
+    "04.17": {
+        "Codigo": "04.17",
         "Descricao": "Casas de repouso e de recuperação, creches, asilos e congêneres."
     },
-    "4.18": {
-        "Codigo": "4.18",
+    "04.18": {
+        "Codigo": "04.18",
         "Descricao": "Inseminação artificial, fertilização in vitro e congêneres."
     },
-    "4.19": {
-        "Codigo": "4.19",
+    "04.19": {
+        "Codigo": "04.19",
         "Descricao": "Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres."
     },
-    "4.2": {
-        "Codigo": "4.2",
+    "04.20": {
+        "Codigo": "04.20",
         "Descricao": "Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie."
     },
-    "4.21": {
-        "Codigo": "4.21",
+    "04.21": {
+        "Codigo": "04.21",
         "Descricao": "Unidade de atendimento, assistência ou tratamento móvel e congêneres."
     },
-    "4.22": {
-        "Codigo": "4.22",
+    "04.22": {
+        "Codigo": "04.22",
         "Descricao": "Planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar, odontológica e congêneres.  (Vide Lei Complementar nº 175, de 2020)"
     },
-    "4.23": {
-        "Codigo": "4.23",
+    "04.23": {
+        "Codigo": "04.23",
         "Descricao": "Outros planos de saúde que se cumpram através de serviços de terceiros contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário.  (Vide Lei Complementar nº 175, de 2020)"
     },
-    "5.01": {
-        "Codigo": "5.01",
+    "05.01": {
+        "Codigo": "05.01",
         "Descricao": "Medicina veterinária e zootecnia."
     },
-    "5.02": {
-        "Codigo": "5.02",
+    "05.02": {
+        "Codigo": "05.02",
         "Descricao": "Hospitais, clínicas, ambulatórios, prontos-socorros e congêneres, na área veterinária."
     },
-    "5.03": {
-        "Codigo": "5.03",
+    "05.03": {
+        "Codigo": "05.03",
         "Descricao": "Laboratórios de análise na área veterinária."
     },
-    "5.04": {
-        "Codigo": "5.04",
+    "05.04": {
+        "Codigo": "05.04",
         "Descricao": "Inseminação artificial, fertilização in vitro e congêneres."
     },
-    "5.05": {
-        "Codigo": "5.05",
+    "05.05": {
+        "Codigo": "05.05",
         "Descricao": "Bancos de sangue e de órgãos e congêneres."
     },
-    "5.06": {
-        "Codigo": "5.06",
+    "05.06": {
+        "Codigo": "05.06",
         "Descricao": "Coleta de sangue, leite, tecidos, sêmen, órgãos e materiais biológicos de qualquer espécie."
     },
-    "5.07": {
-        "Codigo": "5.07",
+    "05.07": {
+        "Codigo": "05.07",
         "Descricao": "Unidade de atendimento, assistência ou tratamento móvel e congêneres."
     },
-    "5.08": {
-        "Codigo": "5.08",
+    "05.08": {
+        "Codigo": "05.08",
         "Descricao": "Guarda, tratamento, amestramento, embelezamento, alojamento e congêneres."
     },
-    "5.09": {
-        "Codigo": "5.09",
+    "05.09": {
+        "Codigo": "05.09",
         "Descricao": "Planos de atendimento e assistência médico-veterinária.  (Vide Lei Complementar nº 175, de 2020)"
     },
-    "6.01": {
-        "Codigo": "6.01",
+    "06.01": {
+        "Codigo": "06.01",
         "Descricao": "Barbearia, cabeleireiros, manicuros, pedicuros e congêneres."
     },
-    "6.02": {
-        "Codigo": "6.02",
+    "06.02": {
+        "Codigo": "06.02",
         "Descricao": "Esteticistas, tratamento de pele, depilação e congêneres."
     },
-    "6.03": {
-        "Codigo": "6.03",
+    "06.03": {
+        "Codigo": "06.03",
         "Descricao": "Banhos, duchas, sauna, massagens e congêneres."
     },
-    "6.04": {
-        "Codigo": "6.04",
+    "06.04": {
+        "Codigo": "06.04",
         "Descricao": "Ginástica, dança, esportes, natação, artes marciais e demais atividades físicas."
     },
-    "6.05": {
-        "Codigo": "6.05",
+    "06.05": {
+        "Codigo": "06.05",
         "Descricao": "Centros de emagrecimento, spa e congêneres."
     },
-    "6.06": {
-        "Codigo": "6.06",
+    "06.06": {
+        "Codigo": "06.06",
         "Descricao": "Aplicação de tatuagens, piercings e congêneres.  (Incluído pela Lei Complementar nº 157, de 2016)"
     },
-    "7.01": {
-        "Codigo": "7.01",
+    "07.01": {
+        "Codigo": "07.01",
         "Descricao": "Engenharia, agronomia, agrimensura, arquitetura, geologia, urbanismo, paisagismo e congêneres."
     },
-    "7.02": {
-        "Codigo": "7.02",
+    "07.02": {
+        "Codigo": "07.02",
         "Descricao": "Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e a instalação e montagem de produtos, peças e equipamentos (exceto o fornecimento de mercadorias produzidas pelo prestador de serviços fora do local da prestação dos serviços, que fica sujeito ao ICMS)."
     },
-    "7.03": {
-        "Codigo": "7.03",
+    "07.03": {
+        "Codigo": "07.03",
         "Descricao": "Elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros, relacionados com obras e serviços de engenharia; elaboração de anteprojetos, projetos básicos e projetos executivos para trabalhos de engenharia."
     },
-    "7.04": {
-        "Codigo": "7.04",
+    "07.04": {
+        "Codigo": "07.04",
         "Descricao": "Demolição."
     },
-    "7.05": {
-        "Codigo": "7.05",
+    "07.05": {
+        "Codigo": "07.05",
         "Descricao": "Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres (exceto o fornecimento de mercadorias produzidas pelo prestador dos serviços, fora do local da prestação dos serviços, que fica sujeito ao ICMS)."
     },
-    "7.06": {
-        "Codigo": "7.06",
+    "07.06": {
+        "Codigo": "07.06",
         "Descricao": "Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres, com material fornecido pelo tomador do serviço."
     },
-    "7.07": {
-        "Codigo": "7.07",
+    "07.07": {
+        "Codigo": "07.07",
         "Descricao": "Recuperação, raspagem, polimento e lustração de pisos e congêneres."
     },
-    "7.08": {
-        "Codigo": "7.08",
+    "07.08": {
+        "Codigo": "07.08",
         "Descricao": "Calafetação."
     },
-    "7.09": {
-        "Codigo": "7.09",
+    "07.09": {
+        "Codigo": "07.09",
         "Descricao": "Varrição, coleta, remoção, incineração, tratamento, reciclagem, separação e destinação final de lixo, rejeitos e outros resíduos quaisquer."
     },
-    "7.1": {
-        "Codigo": "7.1",
+    "07.10": {
+        "Codigo": "07.10",
         "Descricao": "Limpeza, manutenção e conservação de vias e logradouros públicos, imóveis, chaminés, piscinas, parques, jardins e congêneres."
     },
-    "7.11": {
-        "Codigo": "7.11",
+    "07.11": {
+        "Codigo": "07.11",
         "Descricao": "Decoração e jardinagem, inclusive corte e poda de árvores."
     },
-    "7.12": {
-        "Codigo": "7.12",
+    "07.12": {
+        "Codigo": "07.12",
         "Descricao": "Controle e tratamento de efluentes de qualquer natureza e de agentes físicos, químicos e biológicos."
     },
-    "7.13": {
-        "Codigo": "7.13",
+    "07.13": {
+        "Codigo": "07.13",
         "Descricao": "Dedetização, desinfecção, desinsetização, imunização, higienização, desratização, pulverização e congêneres."
     },
-    "7.14": {
-        "Codigo": "7.14",
+    "07.14": {
+        "Codigo": "07.14",
         "Descricao": "Florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e dos serviços congêneres indissociáveis da formação, manutenção e colheita de florestas, para quaisquer fins e por quaisquer meios.  (Redação dada pela Lei Complementar nº 157, de 2016)"
     },
-    "7.15": {
-        "Codigo": "7.15",
+    "07.15": {
+        "Codigo": "07.15",
         "Descricao": "Escoramento, contenção de encostas e serviços congêneres."
     },
-    "7.16": {
-        "Codigo": "7.16",
+    "07.16": {
+        "Codigo": "07.16",
         "Descricao": "Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres."
     },
-    "7.17": {
-        "Codigo": "7.17",
+    "07.17": {
+        "Codigo": "07.17",
         "Descricao": "Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo."
     },
-    "7.18": {
-        "Codigo": "7.18",
+    "07.18": {
+        "Codigo": "07.18",
         "Descricao": "Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres."
     },
-    "7.19": {
-        "Codigo": "7.19",
+    "07.19": {
+        "Codigo": "07.19",
         "Descricao": "Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração e explotação de petróleo, gás natural e de outros recursos minerais."
     },
-    "7.2": {
-        "Codigo": "7.2",
+    "07.20": {
+        "Codigo": "07.20",
         "Descricao": "Nucleação e bombardeamento de nuvens e congêneres."
     },
-    "8.01": {
-        "Codigo": "8.01",
+    "08.01": {
+        "Codigo": "08.01",
         "Descricao": "Ensino regular pré-escolar, fundamental, médio e superior."
     },
-    "8.02": {
-        "Codigo": "8.02",
+    "08.02": {
+        "Codigo": "08.02",
         "Descricao": "Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza."
     },
-    "9.01": {
-        "Codigo": "9.01",
+    "09.01": {
+        "Codigo": "09.01",
         "Descricao": "Hospedagem de qualquer natureza em hotéis, apart-service condominiais, flat, apart-hotéis, hotéis residência, residence-service, suite service, hotelaria marítima, motéis, pensões e congêneres; ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao Imposto Sobre Serviços)."
     },
-    "9.02": {
-        "Codigo": "9.02",
+    "09.02": {
+        "Codigo": "09.02",
         "Descricao": "Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, viagens, excursões, hospedagens e congêneres."
     },
-    "9.03": {
-        "Codigo": "9.03",
+    "09.03": {
+        "Codigo": "09.03",
         "Descricao": "Guias de turismo."
     },
     "10.01": {
@@ -343,8 +343,8 @@ const servicos = {
         "Codigo": "10.09",
         "Descricao": "Representação de qualquer natureza, inclusive comercial."
     },
-    "10.1": {
-        "Codigo": "10.1",
+    "10.10": {
+        "Codigo": "10.10",
         "Descricao": "Distribuição de bens de terceiros."
     },
     "11.01": {
@@ -403,8 +403,8 @@ const servicos = {
         "Codigo": "12.09",
         "Descricao": "Bilhares, boliches e diversões eletrônicas ou não."
     },
-    "12.1": {
-        "Codigo": "12.1",
+    "12.10": {
+        "Codigo": "12.10",
         "Descricao": "Corridas e competições de animais."
     },
     "12.11": {
@@ -491,8 +491,8 @@ const servicos = {
         "Codigo": "14.09",
         "Descricao": "Alfaiataria e costura, quando o material for fornecido pelo usuário final, exceto aviamento."
     },
-    "14.1": {
-        "Codigo": "14.1",
+    "14.10": {
+        "Codigo": "14.10",
         "Descricao": "Tinturaria e lavanderia."
     },
     "14.11": {
@@ -547,8 +547,8 @@ const servicos = {
         "Codigo": "15.09",
         "Descricao": "Arrendamento mercantil (leasing) de quaisquer bens, inclusive cessão de direitos e obrigações, substituição de garantia, alteração, cancelamento e registro de contrato, e demais serviços relacionados ao arrendamento mercantil (leasing).  (Vide Lei Complementar nº 175, de 2020)"
     },
-    "15.1": {
-        "Codigo": "15.1",
+    "15.10": {
+        "Codigo": "15.10",
         "Descricao": "Serviços relacionados a cobranças, recebimentos ou pagamentos em geral, de títulos quaisquer, de contas ou carnês, de câmbio, de tributos e por conta de terceiros, inclusive os efetuados por meio eletrônico, automático ou por máquinas de atendimento; fornecimento de posição de cobrança, recebimento ou pagamento; emissão de carnês, fichas de compensação, impressos e documentos em geral."
     },
     "15.11": {
@@ -627,8 +627,8 @@ const servicos = {
         "Codigo": "17.09",
         "Descricao": "Planejamento, organização e administração de feiras, exposições, congressos e congêneres."
     },
-    "17.1": {
-        "Codigo": "17.1",
+    "17.10": {
+        "Codigo": "17.10",
         "Descricao": "Organização de festas e recepções; bufê (exceto o fornecimento de alimentação e bebidas, que fica sujeito ao ICMS)."
     },
     "17.11": {
@@ -667,8 +667,8 @@ const servicos = {
         "Codigo": "17.19",
         "Descricao": "Consultoria e assessoria econômica ou financeira."
     },
-    "17.2": {
-        "Codigo": "17.2",
+    "17.20": {
+        "Codigo": "17.20",
         "Descricao": "Estatística."
     },
     "17.21": {

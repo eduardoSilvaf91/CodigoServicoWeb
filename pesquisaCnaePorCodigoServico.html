@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="Styles/styles.css">
+    <title>Consulta de Código de Serviço</title>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="Icon/Logo.svg" alt="Logo" class="logo">
+            <h1>Service Code</h1>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Codigo</a>
+            <a href="pesquisaCnaePorCodigoServico.html" id="cnae-link">Cnae</a>
+            <a href="#" id="lista-link">Lista</a>
+        </nav>
+    </header>
+
+    <section class="main-content">  
+
+        <div class="container">
+
+            <h1>Consulta de Código Cnae</h1>
+
+            <br>
+
+            <p>Digite o Código de serviço para pesquisar os Cnaes referentes</p>
+
+            <div class="search-div">
+                <input type="search" class="search-input" name="" id="entrada-input" placeholder="Ex: 10.05" autofocus>
+                
+                <div class="div-button">
+                    <button onclick="consultarCNAE()" class="button">
+                        <img src="Icon/Search.svg" alt="Consultar" class="search-img">
+                        <p>Consultar</p>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="resultado" class="resultado-section"></section>
+
+    <footer>
+        <p>&copy; Versão 0.3 -Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- arquivo contendo o objeto cnaeIndex -->
+    <script src="Js/cnaeIndex.js"></script>
+    <script src="Js/servicos.js"></script>
+    <script src="Js/servicosCnae.js"></script>
+    <script src="Js/scriptBuscaCodigoServico.js"></script>
+    <script>
+        const listaLink = document.getElementById("lista-link");
+        const input = document.getElementById("entrada-input");
+
+        listaLink.addEventListener("click", alertInfo);
+        input.addEventListener("keydown", function(e){
+            if (e.key === 'Enter') {
+                e.preventDefault(); // Evita comportamento padrão se necessário
+                consultarCNAE();         // Submete o formulário -->
+            }
+        });
+
+        function alertInfo(){
+            alert("Ainda em desenvolvimento, versão 0.3");
+        }
+    </script>
+</body>
+</html>

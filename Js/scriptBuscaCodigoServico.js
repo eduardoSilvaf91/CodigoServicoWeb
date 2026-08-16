@@ -31,11 +31,16 @@ function _DoTableService(listaService){
     let tableServico = `
     <table>
         <tr>
-            <th>Código de Serviço Liberado</th>
+            <th>Código de Serviço do Município</th>
         </tr>
     `;
 
     listaService.forEach(itemLista =>{
+
+        if(!servicos[itemLista]){
+            return;
+        }
+
         tableServico+=`
                 <tr>
                     <td>${itemLista} - ${servicos[itemLista].Descricao}</td>
@@ -120,6 +125,59 @@ function _doTableCnae(linhas){
     return  html;
 }
 
+
+function _DoTableServiceCnae(ServiceCode){
+
+    // limita o formado 00.00
+    if (ServiceCode.length != "5" || ServiceCode.indexOf(".") != "2"){
+        return "<div class='container'> Não encontrado <div> ";
+    }
+
+    console.log('depois do if ' + ServiceCode)
+
+    let servico = _DoTableService([ServiceCode])
+
+
+    console.log(servico)
+
+    if(!servico){
+        return "<div class='container'> Não encontrado <div> ";;
+    }
+
+
+    let tableCnae = `
+    <table>
+        <tr>
+            <th>Código Cnae para o Serviço ${ServiceCode}</th>
+        </tr>
+    `;
+
+    if (!servicoCnae[ServiceCode]){
+        return "<div class='container'> Não encontrado <div> ";
+    }
+
+    servicoCnae[ServiceCode].forEach(itemLista =>{
+
+        tableCnae+=`
+                <tr>
+                    <td>${itemLista.CNAE} - ${itemLista.Descricao}</td>
+                </tr>`;
+
+    })
+
+    tableCnae+="</table>";
+
+    let html =`
+        <div class="container"> ${servico} </div>
+        <br>
+        <br>
+        <div class="container"> ${tableCnae} </div>
+    `;
+
+    return html;
+
+}
+
 // -------------------Function Main--------------------------
 function teste(){
     console.log("Teste de função");
@@ -134,6 +192,23 @@ function consultar(){
 
 
     // document.getElementById("resultado").className="container";
+    document.getElementById("resultado").innerHTML=html;
+
+}
+
+
+consultarCNAE
+
+function consultarCNAE(){
+    // alert("Teste");
+    
+    const texto=document.getElementById("entrada-input").value;
+    const item=_limparTexto(texto);
+    const html=_DoTableServiceCnae(item[0]);
+
+    if (!html){
+        html = "Não encontrado!"
+    }
     document.getElementById("resultado").innerHTML=html;
 
 }
