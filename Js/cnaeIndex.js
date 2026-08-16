@@ -296,7 +296,7 @@ const cnaeIndex = {
   },
   "2330305": {
     "CNAE": "2330305",
-    "Item": "7.02.1",
+    "Item": "7.02",
     "Descricao": "preparação de massa de concreto e argamassa para construção"
   },
   "2391501": {
