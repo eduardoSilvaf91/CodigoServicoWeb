@@ -35,3 +35,27 @@ header {
     background: var(--amarelo);
     color: var(--azul);
 }
+
+@media screen and (max-width: 760px){
+    header{
+        flex-direction: column;
+        justify-content: center;
+        gap: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px){
+    header h1{
+        font-size: 1.5rem;
+    }
+    header img{
+        width: 2rem;
+    }
+
+
+    .nav-links a{
+        width: var(--button-width-cel);
+        }
+
+}
+
