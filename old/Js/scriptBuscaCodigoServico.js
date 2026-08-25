@@ -197,8 +197,6 @@ function consultar(){
 }
 
 
-consultarCNAE
-
 function consultarCNAE(){
     // alert("Teste");
     

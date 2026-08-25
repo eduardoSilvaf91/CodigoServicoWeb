@@ -2628,3 +2628,5 @@ const servicoCnae = {
         }
     ]
 };
+
+export default servicoCnae;

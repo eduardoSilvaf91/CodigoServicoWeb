@@ -34,7 +34,7 @@
                 <input type="search" class="search-input" name="" id="entrada-input" placeholder="Ex: 10.05" autofocus>
                 
                 <div class="div-button">
-                    <button onclick="consultarCNAE()" class="button">
+                    <button id="consultar-button-cnae" class="button">
                         <img src="Icon/Search.svg" alt="Consultar" class="search-img">
                         <p>Consultar</p>
                     </button>
@@ -48,28 +48,17 @@
     <section id="resultado" class="resultado-section"></section>
 
     <footer>
-        <p>&copy; Versão 0.3 -Todos os direitos reservados.</p>
+        <p>&copy; Versão 0.3.1 -Todos os direitos reservados.</p>
     </footer>
 
-    <!-- arquivo contendo o objeto cnaeIndex -->
-    <script src="Js/cnaeIndex.js"></script>
-    <script src="Js/servicos.js"></script>
-    <script src="Js/servicosCnae.js"></script>
-    <script src="Js/scriptBuscaCodigoServico.js"></script>
+    
+    <script type="module" src="Js/pesquisar.js"></script>
     <script>
         const listaLink = document.getElementById("lista-link");
-        const input = document.getElementById("entrada-input");
-
         listaLink.addEventListener("click", alertInfo);
-        input.addEventListener("keydown", function(e){
-            if (e.key === 'Enter') {
-                e.preventDefault(); // Evita comportamento padrão se necessário
-                consultarCNAE();         // Submete o formulário -->
-            }
-        });
 
         function alertInfo(){
-            alert("Ainda em desenvolvimento, versão 0.3");
+            alert("Ainda em desenvolvimento, versão 0.4");
         }
     </script>
 </body>

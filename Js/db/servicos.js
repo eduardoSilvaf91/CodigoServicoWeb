@@ -804,3 +804,5 @@ const servicos = {
         "Descricao": "Obras de arte sob encomenda."
     }
 };
+
+export default servicos;

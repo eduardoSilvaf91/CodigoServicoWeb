@@ -1,4 +1,4 @@
-const cnaeIndex = {
+const cnae = {
   "0161001": {
     "CNAE": "0161001",
     "Item": "07.13",
@@ -2851,4 +2851,4 @@ const cnaeIndex = {
   }
 };
 
-// export default cnaeIndex;
+export default cnae;

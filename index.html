@@ -34,7 +34,7 @@
 
             <br>
 
-            <button onclick="consultar()">
+            <button id="consultar-button">
                 <img src="Icon/Search.svg" alt="Consultar" class="search-img">
                 <p>Consultar</p>
             </button>
@@ -46,19 +46,16 @@
     <section id="resultado" class="resultado-section"></section>
 
     <footer>
-        <p>&copy; Versão 0.3 -Todos os direitos reservados.</p>
+        <p>&copy; Versão 0.3.1 -Todos os direitos reservados.</p>
     </footer>
 
-    <!-- arquivo contendo o objeto cnaeIndex -->
-    <script src="Js/cnaeIndex.js"></script>
-    <script src="Js/servicos.js"></script>
-    <script src="Js/scriptBuscaCodigoServico.js"></script>
+    <script src="Js/pesquisar.js" type="module"></script>
     <script>
         const listaLink = document.getElementById("lista-link");
         listaLink.addEventListener("click", alertInfo);
 
         function alertInfo(){
-            alert("Ainda em desenvolvimento, versão 0.2");
+            alert("Ainda em desenvolvimento, versão 0.4");
         }
     </script>
 </body>
